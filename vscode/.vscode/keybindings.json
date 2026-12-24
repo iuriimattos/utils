@@ -208,4 +208,9 @@
   { "key": "ctrl+x",             "command": "-editor.action.clipboardCutAction" },
   { "key": "shift+delete",       "command": "-editor.action.clipboardCutAction" },
   { "key": "shift+insert",       "command": "-editor.action.clipboardPasteAction" }
+  // ============================================================
+  // AULA F87 Pro https://www.youtube.com/watch?v=-lwUvqKi0KE
+  // ============================================================
+  { "key": "ctrl+abnt_c1",       "command": "editor.action.commentLine", "when": "editorTextFocus && !editorReadonly" },
+  { "key": "ctrl+shift+abnt_c1", "command": "editor.action.commentLine", "when": "editorTextFocus && !editorReadonly" }    
 ]
